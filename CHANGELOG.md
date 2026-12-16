@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.1](https://github.com/mlorentedev/ci-workflows/compare/v0.9.0...v0.9.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** Update minor and patch updates ([#143](https://github.com/mlorentedev/ci-workflows/issues/143)) ([c278c77](https://github.com/mlorentedev/ci-workflows/commit/c278c77159398927d2b9484be592722632816f1b))
+
 ## [0.9.0](https://github.com/mlorentedev/ci-workflows/compare/v0.8.0...v0.9.0) (2026-11-18)
 
 
